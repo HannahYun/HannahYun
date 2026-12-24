@@ -26,8 +26,6 @@ I work on vision-language models and multimodal learning: how models align what 
   **Hannah Yun**, Junyeong Maeng, Eunsong Kang, Heung-Il Suk<br>
   MICCAI 2025 · [Code](https://github.com/HannahYun/Diff-RRG)
 
-**Patent** · Medical image report generation method and apparatus, Korean patent application 10-2025-0118193 (2025)
-
 ## Experience
 
 | | | |
