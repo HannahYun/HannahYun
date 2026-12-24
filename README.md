@@ -2,7 +2,7 @@
 
 **AI Researcher at [Deepnoid](https://www.deepnoid.com)** · Seoul, South Korea
 
-I work on vision-language models and multimodal learning: how models align what they see with what they say, generate long-form text that stays faithful to the input, and ground each statement in visual evidence. Much of my recent work applies this to radiology (chest X-ray, CT and brain MRI).
+I work on vision-language models and multimodal learning, with recent work in radiology.
 
 **Research interests** · Vision-Language Models · Multimodal Learning · Large Language Models · Representation Learning · Grounded Text Generation · Explainable AI
 
