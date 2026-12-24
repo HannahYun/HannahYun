@@ -58,4 +58,4 @@ More in [Competitions](https://github.com/HannahYun/Competitions).
 
 ## Contact
 
-[hansiyun0629@gmail.com](mailto:hansiyun0629@gmail.com)
+[hansiyun0629@gmail.com](mailto:hansiyun0629@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hannah-yun-297261259/)
