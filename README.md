@@ -42,6 +42,10 @@ M.S. thesis: *Bridging the Gap in Radiology Report Generation: A Dual-Guidance A
 
 ## Awards
 
+- **1st place**, MICCAI 2026 Challenge, VLM3D-MRI-CLS task (team lead)
+- **2nd place**, MICCAI 2026 Challenge, VLM3D-CT-CLS task
+- **2nd place**, MICCAI 2026 Challenge, TREAT-MMTB-CLS task
+- **3rd place**, MICCAI 2026 Challenge, TREAT-MMTB-DET/SEG task
 - **1st place (Grand Prize)**, LG Display Quality Classification AI Competition, LG Aimers 2nd (2023) · [Solution](https://github.com/HannahYun/2023-LG-DISPLAY-Quality-Classification-1st-place-Solution)
 - **2nd place**, CJ Logistics Future Technology Challenge (2023)
 - **5th place**, Lung Cancer Prognosis Prediction AI Competition (2022)
