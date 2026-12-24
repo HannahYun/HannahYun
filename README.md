@@ -8,14 +8,14 @@ I work on vision-language models and multimodal learning: how models align what 
 
 ## Publications
 
-<sup>\* equal contribution</sup>
+<sup>\* equal contribution · † equal second authors</sup>
 
 - **STAVL-MR: Statement Verification Pretraining for Brain MRI Vision-Language Models**<br>
   **Hannah Yun**\*, Hyunwoong Kim\*, Taejin Jeong, Junhyun Park, Mingyeong Jeon, Seongeun Lee, Jonggwon Park<br>
   arXiv preprint, 2026 · [Paper](https://arxiv.org/abs/2612.15988)
 
 - **GLINT: Sparsely Gated Vision-Language Alignment for Fine-Grained Radiology Representations**<br>
-  Jonggwon Park\*, Seongeun Lee\*, Junhyun Park, **Hannah Yun**, Hyunwoong Kim, Sohyun Jeong, Hyewon Kang, Byungmu Yoon, Kyoyun Choi<br>
+  Jonggwon Park\*, Seongeun Lee\*, Junhyun Park†, **Hannah Yun**†, Hyunwoong Kim, Sohyun Jeong, Hyewon Kang, Byungmu Yoon, Kyoyun Choi<br>
   NeurIPS 2026 · [Paper](https://arxiv.org/abs/2606.03180)
 
 - **SD-GRPO: Verifiable Segment Decomposition for Long-Form Vision-Language Generation**<br>
@@ -24,7 +24,7 @@ I work on vision-language models and multimodal learning: how models align what 
 
 - **Diff-RRG: Longitudinal Disease-wise Patch Difference as Guidance for LLM-based Radiology Report Generation**<br>
   **Hannah Yun**, Junyeong Maeng, Eunsong Kang, Heung-Il Suk<br>
-  MICCAI 2025 · [Code](https://github.com/HannahYun/Diff-RRG)
+  MICCAI 2025 · [Paper](https://papers.miccai.org/miccai-2025/0234-Paper4138.html) · [Code](https://github.com/HannahYun/Diff-RRG)
 
 ## Experience
 
