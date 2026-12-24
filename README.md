@@ -2,10 +2,6 @@
 
 <a href="https://hannahyun.github.io"><img src="https://img.shields.io/badge/Website-hannahyun.github.io-2698BA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website: hannahyun.github.io" height="34"></a>
 
-### 👉 Full profile: [hannahyun.github.io](https://hannahyun.github.io)
-
-Publications, experience, awards and patents are on the site.
-
 **AI Researcher at Deepnoid** · Seoul, South Korea
 
 **Research interests** · Vision-Language Models · Multimodal Learning · Foundation Models · Large Language Models · Representation Learning · Grounded Text Generation · Explainable AI
